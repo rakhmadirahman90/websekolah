@@ -1,0 +1,6 @@
+{
+  "name": "Perguruan Islam Jannatul Ma'wa",
+  "description": "Website resmi Perguruan Islam Jannatul Ma'wa. Membentuk generasi berilmu, beriman, dan berakhlak mulia. Informasi PPDB Online, akademik, kesiswaan, prestasi, berita, dan galeri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
